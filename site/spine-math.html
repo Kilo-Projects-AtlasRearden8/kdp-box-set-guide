@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Print Spine Math for Box Sets and Omnibus Editions — Asdale Dynamics, LLC</title>
+<link rel="stylesheet" href="shared.css">
+</head>
+<body>
+<header>
+<h1>Print Spine Math for Box Sets and Omnibus Editions</h1>
+<p><a href="index.html">← Back to guide</a> &bull; <a href="checklist.html">Printable checklist</a></p>
+</header>
+
+<p>The spine is the part of the book that shows on a bookstore shelf. Its width depends on the number of pages and the paper thickness. For a box set or omnibus, you must combine the page counts of all the books inside, add front and back matter, and calculate the spine width so your cover designer or KDP cover calculator produces a cover that wraps correctly. A spine that is too narrow or too wide causes a warped cover, a misaligned barcode, or a rejected print file.</p>
+
+<h2>How paper thickness works</h2>
+<p>Print-on-demand printers use a number called pages per inch (PPI) to describe paper thickness. KDP white paper is approximately 444 PPI for paperbacks; KDP cream paper is approximately 400 PPI. Hardcovers and other printers use different PPI values, so always confirm the number with your printer before finalizing the cover.</p>
+<p>The basic formula:</p>
+<pre>spine width in inches = total pages ÷ PPI</pre>
+<p>Round the result to three decimal places for the cover file.</p>
+
+<h2>Step 1: Count total pages</h2>
+<p>Count every page that will be printed inside the omnibus cover:</p>
+<ul>
+<li>All pages of every included book, including each book's own front matter and back matter if you are reproducing them</li>
+<li>The omnibus title page (1 page)</li>
+<li>The omnibus copyright page (1 page)</li>
+<li>The omnibus table of contents (usually 1-2 pages)</li>
+<li>Any foreword, introduction, or about-the-author pages you add</li>
+<li>Blank pages the printer inserts (usually 1-2 at the front and back)</li>
+</ul>
+<p>Do not double count. If you merge five books into one omnibus, add each book's page count once, then add the new omnibus front matter.</p>
+
+<h2>Step 2: Choose paper and PPI</h2>
+<table>
+<tr><th>Printer</th><th>Paper</th><th>Approximate PPI</th></tr>
+<tr><td>KDP paperback</td><td>White</td><td>444</td></tr>
+<tr><td>KDP paperback</td><td>Cream</td><td>400</td></tr>
+<tr><td>KDP hardcover</td><td>White</td><td>varies by case</td></tr>
+</table>
+<p>Confirm PPI with your printer's cover template or cover calculator before you submit files.</p>
+
+<h2>Step 3: Apply the formula</h2>
+<pre>spine width = total pages ÷ PPI</pre>
+
+<h2>Worked example: Dylan's omnibus</h2>
+<p>Dylan Asdale is publishing <em>The Massive AI Manual: Box Set Volume 1</em> as a 6 x 9 inch KDP paperback on white paper. The contents are:</p>
+<ul>
+<li>Book 1: 300 pages</li>
+<li>Book 2: 300 pages</li>
+<li>Book 3: 300 pages</li>
+<li>Omnibus title page: 1 page</li>
+<li>Omnibus copyright page: 1 page</li>
+<li>Omnibus table of contents: 2 pages</li>
+<li>About the author: 1 page</li>
+<li>Printer blank pages: 2 pages</li>
+</ul>
+<p>Total pages = 300 + 300 + 300 + 1 + 1 + 2 + 1 + 2 = 907 pages</p>
+<p>Spine width = 907 ÷ 444 = 2.043 inches</p>
+<p>Dylan gives his cover designer or KDP cover calculator a spine width of 2.043 inches.</p>
+
+<h2>Example table for quick estimates</h2>
+<p>These are estimates for KDP white paper (444 PPI). Confirm with your printer.</p>
+<table>
+<tr><th>Total pages</th><th>Spine width (white paper, 444 PPI)</th></tr>
+<tr><td>100</td><td>0.225 in</td></tr>
+<tr><td>200</td><td>0.450 in</td></tr>
+<tr><td>300</td><td>0.676 in</td></tr>
+<tr><td>500</td><td>1.126 in</td></tr>
+<tr><td>750</td><td>1.689 in</td></tr>
+<tr><td>900</td><td>2.027 in</td></tr>
+<tr><td>1000</td><td>2.252 in</td></tr>
+<tr><td>1500</td><td>3.378 in</td></tr>
+</table>
+<p>For cream paper (400 PPI), the spine is wider. 900 pages on cream paper = 900 ÷ 400 = 2.250 inches.</p>
+
+<h2>Hardcover differences</h2>
+<p>Hardcover case wraps include the boards, so the spine width on the cover file is not the same as the paperback formula. Use your printer's hardcover cover template and enter the exact page count there. Do not use the paperback PPI formula for hardcovers.</p>
+
+<h2>Checklist before you publish</h2>
+<ul class="checklist">
+<li>Confirm paper type (white or cream) and PPI with your printer.</li>
+<li>Count every interior page, including omnibus front matter and printer blanks.</li>
+<li>Calculate spine width = total pages ÷ PPI, rounded to three decimals.</li>
+<li>Give the spine width to your cover designer or enter it in the cover calculator.</li>
+<li>Order a proof copy and check that the spine wraps straight and text is centered.</li>
+<li>Recalculate if you change page count, trim size, or paper type after the first proof.</li>
+</ul>
+
+<h2>Related reading</h2>
+<p>See <a href="isbns.html">ISBNs for Box Sets</a> for the omnibus ISBN, <a href="metadata.html">Combined Metadata</a> for the copyright page, <a href="series-order.html">Series Ordering</a> for the reading order inside the set, and the <a href="checklist.html">Printable Checklist</a> before you upload.</p>
+
+<footer>
+<p>Credit: Asdale Dynamics, LLC. Local-first guide: open this HTML file directly in your browser. No build step, no accounts, no internet required.</p>
+</footer>
+</body>
+</html>

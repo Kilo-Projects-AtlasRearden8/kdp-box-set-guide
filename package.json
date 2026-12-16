@@ -1,0 +1,11 @@
+{
+  "name": "kdp-box-set-guide",
+  "version": "1.0.0",
+  "description": "Beginner manual for indie authors publishing box sets and omnibus editions: ISBNs, combined metadata, print spine math, series ordering, printable checklist.",
+  "license": "MIT",
+  "author": "Asdale Dynamics, LLC",
+  "scripts": {
+    "test": "node --test"
+  },
+  "type": "module"
+}
