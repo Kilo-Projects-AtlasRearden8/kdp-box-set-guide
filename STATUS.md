@@ -7,7 +7,7 @@ A beginner manual for indie authors publishing box sets and omnibus editions on 
 ### Files
 
 - `idea.md` — idea validation (Problem / Who / Today / Alternatives / Why this wins / VERDICT: BUILD)
-- `README.md` — guide overview with a Usage section containing copy-paste commands
+- `README.md` — warm, beginner-friendly overview with Usage section containing copy-paste commands for Markdown, HTML site, and tests
 - `LICENSE` — MIT License, copyright line exactly `Copyright (c) 2026 Asdale Dynamics, LLC`
 - `package.json` — npm project with `npm test` script
 - `test/index.test.js` — automated tests run with `node --test`
